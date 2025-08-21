@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Aastha ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Opening Gate Overlay -->
+    <div id="gateOverlay" class="gate-overlay" aria-hidden="true">
+        <div class="gate-card">
+            <div class="gate-heart">💖🔒</div>
+            <h2 class="gate-title">Enter the key to my heart</h2>
+            <p class="gate-sub">Hint: Your name + special number</p>
+            <div class="gate-inputs">
+                <input type="password" id="gatePassword" class="gate-input" placeholder="Password e.g., Aastha19" autocomplete="off">
+                <button id="gateUnlockBtn" class="primary-btn">Unlock</button>
+            </div>
+            <div id="gateError" class="gate-error" role="alert" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    <div class="floating-hearts"></div>
+    
+    <!-- Music Player -->
+    <div class="music-player">
+        <button class="music-toggle" id="musicToggle">
+            <span class="music-icon">🎵</span>
+        </button>
+        <audio id="backgroundMusic" loop>
+            <source src="assets/audio/romantic-piano.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>💖 My Love</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#collage" class="nav-link">Photos</a></li>
+                <li><a href="#timeline" class="nav-link">Timeline</a></li>
+                <li><a href="#letter" class="nav-link">Letter</a></li>
+                <li><a href="#wishes" class="nav-link">Wishes</a></li>
+                <li><a href="#gratitude" class="nav-link">Gratitude</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#promise" class="nav-link">Promise</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <header class="header">
+                <h1 class="main-title" id="heroTitle"></h1>
+                <p class="subtitle" id="heroSubtitle">You are the most beautiful part of my story.</p>
+                <div class="hero-actions">
+                    <button class="primary-btn" id="startJourneyBtn">🎉 Start the Journey</button>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <section class="photo-section">
+                    <div class="photo-frame">
+                        <img src="WhatsApp Image 2025-08-21 at 4.09.11 PM.jpeg" 
+                             alt="Beautiful memories together" class="girlfriend-photo">
+                        <div class="frame-decoration"></div>
+                    </div>
+                </section>
+
+                <section class="action-section">
+                    <button class="heart-button" id="readHeartBtn">
+                        <span class="button-text">Read My Heart</span>
+                        <div class="button-hearts">
+                            <span class="heart">❤️</span>
+                            <span class="heart">💕</span>
+                            <span class="heart">💖</span>
+                        </div>
+                    </button>
+                </section>
+            </main>
+        </div>
+    </section>
+
+    <!-- Photo Collage Section -->
+    <section id="collage" class="collage-section">
+        <div class="container">
+            <h2 class="section-title">Our Little Universe</h2>
+            <div class="collage-grid">
+                <figure class="collage-item tall reveal-on-scroll" onclick="openLightbox(0)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.13.59 PM.jpeg" alt="My Forever Smile">
+                    <figcaption>My Forever Smile</figcaption>
+                </figure>
+                <figure class="collage-item wide reveal-on-scroll" onclick="openLightbox(1)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.16.21 PM (1).jpeg" alt="My Home">
+                    <figcaption>My Home</figcaption>
+                </figure>
+                <figure class="collage-item reveal-on-scroll" onclick="openLightbox(2)">
+                    <img src="WhatsApp Image 2025-08-21 at 4.17.33 PM.jpeg" alt="Sunshine">
+                    <figcaption>Sunshine</figcaption>
+                </figure>
+                <figure class="collage-item wide reveal-on-scroll" onclick="openLightbox(3)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.14.18 PM.jpeg" alt="The Softest Laugh">
+                    <figcaption>The Softest Laugh</figcaption>
+                </figure>
+                <figure class="collage-item tall reveal-on-scroll" onclick="openLightbox(5)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.16.21 PM (4).jpeg" alt="Always, You">
+                    <figcaption>Always, You</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline of Memories -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Timeline of Us</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>19 Aug</h3>
+                        <p>The day my world got its brightest star.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>First Long Call</h3>
+                        <p>The first time we talked till 3 AM — I never wanted it to end.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>Our Song</h3>
+                        <p>Every note now has your name in it.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>Sunset Promise</h3>
+                        <p>We watched the sky and promised forever.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>Inside Jokes</h3>
+                        <p>Laughs that only we understand.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>First Gift</h3>
+                        <p>I kept the ribbon. I keep everything that’s you.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>That Look</h3>
+                        <p>The moment I knew: it’s always you.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <h3>Right Now</h3>
+                        <p>We’re writing the most beautiful chapter.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Letter Section (Scroll Reveal) -->
+    <section id="letter" class="letter-section">
+        <div class="container">
+            <h2 class="section-title">A Letter for You</h2>
+            <div class="letter-long">
+                <p class="letter-paragraph reveal-on-scroll">If I could show you my heart, you would see your name written on every wall, every corner, every breath. You turned ordinary days into poetry, and now even silence sounds like your laughter to me.</p>
+                <p class="letter-paragraph reveal-on-scroll">I don’t know how to measure love, but I feel it in every sunrise that reminds me of your eyes, in every late night that feels warmer because of you, in every small moment that becomes a memory because you are in it.</p>
+                <p class="letter-paragraph reveal-on-scroll">So on your day, I promise to love you louder, softer, better. To be your calm, your chaos, your forever fan. Happy Birthday, Aastha — may life be as gentle to you as you are to me. — Arpit 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wish Generator -->
+    <section id="wishes" class="wishes-section">
+        <div class="container">
+            <h2 class="section-title">Pick a Number, Get a Wish</h2>
+            <div class="wishes-box">
+                <input type="number" id="wishNumber" class="wish-input" min="1" max="20" placeholder="1–20">
+                <button id="generateWishBtn" class="primary-btn">Generate Wish</button>
+            </div>
+            <div id="wishResult" class="wish-result"></div>
+        </div>
+    </section>
+
+    <!-- Gratitude Wall -->
+    <section id="gratitude" class="gratitude-section">
+        <div class="container">
+            <h2 class="section-title">Reasons I Love You</h2>
+            <div class="gratitude-grid">
+                <div class="reason-card"><div class="front">You’re my calm</div><div class="back">You silence every storm in me.</div></div>
+                <div class="reason-card"><div class="front">Your smile</div><div class="back">It restarts my world.</div></div>
+                <div class="reason-card"><div class="front">Your voice</div><div class="back">My favorite sound.</div></div>
+                <div class="reason-card"><div class="front">Your honesty</div><div class="back">It makes me braver.</div></div>
+                <div class="reason-card"><div class="front">Your kindness</div><div class="back">You soften my edges.</div></div>
+                <div class="reason-card"><div class="front">Your eyes</div><div class="back">I could live there.</div></div>
+                <div class="reason-card"><div class="front">Your chaos</div><div class="back">It matches mine beautifully.</div></div>
+                <div class="reason-card"><div class="front">Your care</div><div class="back">You heal me without trying.</div></div>
+                <div class="reason-card"><div class="front">Your belief</div><div class="back">You make me better.</div></div>
+                <div class="reason-card"><div class="front">Your presence</div><div class="back">Home is a person — you.</div></div>
+                <div class="reason-card"><div class="front">Your patience</div><div class="back">It holds me together.</div></div>
+                <div class="reason-card"><div class="front">Your love</div><div class="back">My favorite place to live.</div></div>
+                <div class="reason-card"><div class="front">Your hugs</div><div class="back">My best medicine.</div></div>
+                <div class="reason-card"><div class="front">Your dreams</div><div class="back">I want to build them with you.</div></div>
+                <div class="reason-card"><div class="front">Your forever</div><div class="back">It has my name on it.</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz -->
+    <section id="quiz" class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">A Tiny Quiz</h2>
+            <div class="quiz-card">
+                <p class="quiz-question">Who makes me smile the most?</p>
+                <div class="quiz-options">
+                    <button class="quiz-option" data-correct="false">Netflix</button>
+                    <button class="quiz-option" data-correct="false">Friends</button>
+                    <button class="quiz-option" data-correct="true">Aastha</button>
+                </div>
+                <div id="quizResult" class="quiz-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music + Animation -->
+    <section id="music" class="music-section">
+        <div class="container">
+            <h2 class="section-title">For Your Ears and Heart</h2>
+            <div class="balloons" id="balloons"></div>
+            <button id="sendKissBtn" class="primary-btn">Send a kiss 💋</button>
+        </div>
+    </section>
+
+    <!-- Final Promise Section -->
+    <section id="promise" class="promise-section">
+        <div class="container">
+            <h2 class="section-title">My Promises to You</h2>
+            <ul class="promise-list" id="promiseList">
+                <li><label><input type="checkbox"> I will choose you in every universe.</label></li>
+                <li><label><input type="checkbox"> I will protect your peace.</label></li>
+                <li><label><input type="checkbox"> I will be kinder than yesterday.</label></li>
+                <li><label><input type="checkbox"> I will listen to the quiet parts of you.</label></li>
+                <li><label><input type="checkbox"> I will celebrate your wins like my own.</label></li>
+                <li><label><input type="checkbox"> I will hold your hand through storms.</label></li>
+                <li><label><input type="checkbox"> I will keep learning your love language.</label></li>
+                <li><label><input type="checkbox"> I will never stop choosing us.</label></li>
+            </ul>
+            <button id="startPromisesBtn" class="primary-btn">Start the promises</button>
+        </div>
+    </section>
+
+    <!-- Surprise Ending -->
+    <section id="surprise" class="surprise-section">
+        <div class="container">
+            <h2 class="section-title">A Tiny Secret</h2>
+            <button id="surpriseBtn" class="primary-btn">Click Me 💖</button>
+            <p id="secretNote" class="secret-note" hidden>One day, I’ll change your last name to mine.</p>
+        </div>
+    </section>
+
+    <!-- My Heart for You Section -->
+    <section id="heart" class="heart-section">
+        <div class="container">
+            <h2 class="section-title">My Heart for You</h2>
+            <div class="heart-content">
+                <div class="heart-text">
+                    <p class="romantic-paragraph">Without you, time moves slower… I count the days until I can see you again.</p>
+                    <p class="romantic-paragraph">Every heartbeat reminds me of your love, every breath I take is filled with memories of us.</p>
+                </div>
+                <div class="floating-hearts-bg">
+                    <div class="heart-emoji">💖</div>
+                    <div class="heart-emoji">💕</div>
+                    <div class="heart-emoji">💝</div>
+                    <div class="heart-emoji">💗</div>
+                    <div class="heart-emoji">💓</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox(0)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.13.58 PM (1).jpeg" alt="Memory 1">
+                    <div class="gallery-overlay">
+                        <span class="heart-icon">💖</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(1)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.13.58 PM (2).jpeg" alt="Memory 2">
+                    <div class="gallery-overlay">
+                        <span class="heart-icon">💕</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(2)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.13.58 PM (3).jpeg" alt="Memory 3">
+                    <div class="gallery-overlay">
+                        <span class="heart-icon">💝</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(3)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.16.21 PM (2).jpeg" alt="Memory 4">
+                    <div class="gallery-overlay">
+                        <span class="heart-icon">💗</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(4)">
+                    <img src="WhatsApp Image 2025-08-21 at 4.20.49 PM.jpeg" alt="Memory 5">
+                    <div class="gallery-overlay">
+                        <span class="heart-icon">💓</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(5)">
+                    <img src="WhatsApp Image 2025-08-21 at 3.16.21 PM (4).jpeg" alt="Memory 6">
+                    <div class="gallery-overlay">
+                        <span class="heart-icon">💖</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Message Section -->
+    <section id="message" class="message-section">
+        <div class="container">
+            <h2 class="section-title">A Special Message</h2>
+            <div class="message-content">
+                <div class="message-text">
+                    <p>"No matter how far you are, you are always in my heart."</p>
+                </div>
+                <div class="animated-heart">
+                    <span class="heart-beat">💖</span>
+                </div>
+                <button class="reveal-btn" onclick="revealSpecialMessage()">Click to Reveal More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox for Gallery -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" src="" alt="">
+        <div class="lightbox-nav">
+            <button onclick="changeImage(-1)">&#10094;</button>
+            <button onclick="changeImage(1)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- Popup Letter Modal -->
+    <div class="modal-overlay" id="letterModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+            <div class="letter-content">
+                <h2 class="letter-title">My Dearest Love</h2>
+                <div class="letter-text">
+                    <p>Every morning I wake up and the first thing I think about is you. Every night before I sleep, I dream of your smile. The space you've left in my heart is so vast that sometimes I feel like I'm drowning in memories of us.</p>
+                    
+                    <p>I miss the way you laugh, the sound of your voice, the warmth of your presence. I miss the little things - the way you'd play with your hair when you're thinking, how your eyes light up when you're excited, the way you'd always know exactly what to say to make me feel better.</p>
+                    
+                    <p>Time moves so slowly without you. Every second feels like an eternity, every day like a year. I find myself looking at old photos, reading our old messages, trying to hold onto every precious moment we shared.</p>
+                    
+                    <p>I miss you more than the stars miss the night sky, more than the ocean misses the moon, more than words could ever express. My heart aches with the weight of missing you, and I would give anything to have you back in my arms.</p>
+                    
+                    <p>Please know that you are always in my thoughts, my dreams, and my heart. I love you more than ever, and I will wait for you until the end of time.</p>
+                    
+                    <p class="signature">Forever Yours,<br>With All My Love</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
+</html> 
